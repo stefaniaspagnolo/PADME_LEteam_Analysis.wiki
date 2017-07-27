@@ -58,3 +58,5 @@ In the meantime,  the master branch is updated by other developers; I can "git p
 I can push origin develop to propagate the local status of the code to the remote branch (i.e. the remote branch will now incorporate the changes produced earlier in master). Then I can (from the web) open a pull request (request for merging the remote branch branchInLocalUse with the remote master branch); The manager can accept the pull request => the new code in the branchInLocalUse is incorporated into the master branch; the manager can remove the remote branch branchInLocalUse. With "git branch -d branchInLocalUse" I remove the local copy of the branch (after switching to master). I update the local version of master with "git pull origin master".
  
  
+## Useful links 
+*Git User Manual*: https://git-scm.com/docs
