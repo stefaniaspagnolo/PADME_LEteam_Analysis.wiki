@@ -9,7 +9,7 @@ Steps to be followed:
 * ask E. Leonardi to become a member of the Developers team of the Git Organization "PADME-Experiment" (https://github.com/orgs/PADME-Experiment/dashboard)
 * ask S. Spagnolo to become a member of the LE-developer team of the Git Organization "PADME-Experiment" (https://github.com/orgs/PADME-Experiment/dashboard)
 * associate a sshkey [for connections through your afs account and/or for connections through your laptop/desktop] to your Git account (from your icon/avatar click on settings and follow "SSH and GPG keys"; follow the instructions written there);
-+* this is necessary in order to be able to copy locally the code and to propagate (push) your changes to the code in the repository
+   * this is necessary in order to be able to copy locally the code and to propagate (push) your changes to the code in the repository
 
 A list of useful Git commands: 
 * git clone ssh://git@github.com/PADME-Experiment/padme-fw
