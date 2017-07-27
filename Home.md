@@ -13,39 +13,39 @@ Steps to be followed:
 
 A list of useful Git commands: 
 * git clone ssh://git@github.com/PADME-Experiment/padme-fw
-** clone the repository (includes all branches) padme-fw (accessible on the web at https://github.com/PADME-Experiment/padme-fw)
+* * clone the repository (includes all branches) padme-fw (accessible on the web at https://github.com/PADME-Experiment/padme-fw)
 * git checkout feature/targetdigi
-** switch your local code (by default = code in the branch master) to the code in the branch feature/targetdigi
+* * switch your local code (by default = code in the branch master) to the code in the branch feature/targetdigi
 * git clone ssh://git@github.com/PADME-Experiment/LE_team_analysis
-** clone the repository (includes all branches) LE_team_analysis (accessible on the web at https://github.com/PADME-Experiment/LE_team_analysis)
+* * clone the repository (includes all branches) LE_team_analysis (accessible on the web at https://github.com/PADME-Experiment/LE_team_analysis)
 * git clone ssh://git@github.com/stefaniaspagnolo/PADME_LEteam_Analysis 
-** clone the repository (includes all branches) PADME_LEteam_Analysis (accessible on the web at https://github.com/stefaniaspagnolo/PADME_LEteam_Analysis)
+* * clone the repository (includes all branches) PADME_LEteam_Analysis (accessible on the web at https://github.com/stefaniaspagnolo/PADME_LEteam_Analysis)
 * git config --list
-** show configuration options
+* * show configuration options
 * git status 
-** show the branch you are on and how much does it differs with respect to the corresponding remote
+* * show the branch you are on and how much does it differs with respect to the corresponding remote
 * git diff develop master
-** show diffs between two (local) branches; you fist must have checked them out
+* * show diffs between two (local) branches; you fist must have checked them out
 * git branch
-** show the (local) branches
+* * show the (local) branches
 * git branch feature/addTDigis
-** create the (local) branch feature/addTDigis
+* * create the (local) branch feature/addTDigis
 * git push origin develop
-** push the (local) branch develop to the remote repository (create the remote branch)
+* * push the (local) branch develop to the remote repository (create the remote branch)
 * git branch -d develop
-** delete the (local) branch develop
+* * delete the (local) branch develop
 * git remote
-** show the "name" of the remote repository being used
+* * show the "name" of the remote repository being used
 * git remote -v 
-** show the "name" and URL of the remote repository being used
+* * show the "name" and URL of the remote repository being used
 * git pull 
-** update the local branch with changes undergone in the remote corresponding branch & merge with the local code; it's a combination of fetch + merge;
-** NOTE: in principle git pull syntax is 
+* * update the local branch with changes undergone in the remote corresponding branch & merge with the local code; it's a combination of fetch + merge;
+* * NOTE: in principle git pull syntax is 
 _git pull [options] [<repository> [<refspec>…​]]_
 you get <repository> from the "name" of the remote (given by git remote) and <refspec> is the name of the branch you are working on 
 * git push 
-** push the local code (already committed to the local repository) to the remote branch/repository
-** NOTE: in principle git push syntax is 
+* * push the local code (already committed to the local repository) to the remote branch/repository
+* * NOTE: in principle git push syntax is 
 _git pull [options] [<repository> [<refspec>…​]]_
 you get <repository> from the "name" of the remote (given by git remote) and <refspec> is the name of teh branch you are working on
 
