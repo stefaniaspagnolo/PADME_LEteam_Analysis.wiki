@@ -41,13 +41,13 @@ A list of useful Git commands:
 * git pull 
 * * update the local branch with changes undergone in the remote corresponding branch & merge with the local code; it's a combination of fetch + merge;
 * * NOTE: in principle git pull syntax is 
-_git pull [options] [<repository> [<refspec>…​]]_
-you get <repository> from the "name" of the remote (given by git remote) and <refspec> is the name of the branch you are working on 
+_git pull [options] [_repository_ [_refspec_]]_
+you get _repository_ from the "name" of the remote (given by git remote) and _refspec_ is the name of the branch you are working on 
 * git push 
 * * push the local code (already committed to the local repository) to the remote branch/repository
 * * NOTE: in principle git push syntax is 
-_git pull [options] [<repository> [<refspec>…​]]_
-you get _<repository>_ from the "name" of the remote (given by git remote) and _<refspec>_ is the name of teh branch you are working on
+_git pull [options] [repository [refspec​]]_
+you get _repository_ from the "name" of the remote (given by git remote) and _refspec_ is the name of teh branch you are working on
 
 ## Typical Use Cases 
 
