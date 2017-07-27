@@ -47,7 +47,7 @@ you get <repository> from the "name" of the remote (given by git remote) and <re
 * * push the local code (already committed to the local repository) to the remote branch/repository
 * * NOTE: in principle git push syntax is 
 _git pull [options] [<repository> [<refspec>…​]]_
-you get <repository> from the "name" of the remote (given by git remote) and <refspec> is the name of teh branch you are working on
+you get _<repository>_ from the "name" of the remote (given by git remote) and _<refspec>_ is the name of teh branch you are working on
 
 ## Typical Use Cases 
 
