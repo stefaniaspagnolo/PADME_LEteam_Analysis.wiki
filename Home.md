@@ -1,6 +1,6 @@
 # Welcome to the PADME_LEteam_Analysis wiki!
 
-This repository is a test repository to exercise the use of GitHub. The code is not official and not meant to work compile, build and run correctly. 
+This repository is a test repository to exercise the use of GitHub. The code is not official and not meant to compile, build or run correctly. 
 
  
 ## Basic instructions on how to use GitHub. 
